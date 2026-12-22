@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDOSR — Mon premier site web</title>
+    <meta name="description" content="Page web IDOSR — OFPPT.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#accueil" class="brand">
+                <span class="brand-badge">IDOSR</span>
+                <span class="brand-title">My Web Page</span>
+            </a>
+
+            <button type="button" class="icon-btn" id="themeToggle" title="Changer de thème" aria-label="Changer de thème clair ou sombre">
+                <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero">
+            <div class="container">
+                <div class="hero-card">
+                    <div class="hero-card-bar">
+                        <span>IDOSR &mdash; My Web Page</span>
+                        <span class="pill">HTML / CSS</span>
+                    </div>
+
+                    <div class="hero-card-body">
+                        <h1 class="hero-title">Hello IDOSR</h1>
+                        <p class="hero-warning">Watch yourself!</p>
+                        <p class="hero-quote">&ldquo;The bull that&rsquo;s going to gore you is still backing up!&rdquo;</p>
+                        <p class="hero-subtitle">Bienvenue dans notre premier site web !</p>
+                    </div>
+
+                    <div class="hero-card-footer">
+                        <span>A simple HTML and CSS project</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="image" class="section">
+            <div class="container">
+                <figure class="proverb-card">
+                    <button type="button" class="image-trigger" id="openLightbox" aria-label="Agrandir l'image du proverbe OFPPT">
+                        <img src="ofppt.jpg" alt="Proverbe marocain du taureau - OFPPT" class="proverb-img">
+                    </button>
+                    <figcaption class="proverb-caption">
+                        <p class="darija" dir="rtl" lang="ar">جمع راسك، راه الثور لي غادى ينطحك راه مازال راجع بلور !</p>
+                        <p class="translation">&laquo;&nbsp;Watch yourself! The bull that&rsquo;s going to gore you is still backing up!&nbsp;&raquo;</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <span><strong>IDOSR &mdash; My Web Page</strong> &bull; OFPPT</span>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Aperçu agrandi" hidden>
+        <button type="button" class="lightbox-close" id="closeLightbox" aria-label="Fermer">&times;</button>
+        <img src="ofppt.jpg" alt="Proverbe marocain du taureau - OFPPT">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
